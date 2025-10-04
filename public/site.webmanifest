@@ -1,0 +1,16 @@
+{
+  "name": "Patriot Pest Control Admin",
+  "short_name": "PPC Admin",
+  "description": "Admin panel for Patriot Pest Control website",
+  "start_url": "/admin",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
